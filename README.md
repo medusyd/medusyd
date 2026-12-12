@@ -1,14 +1,6 @@
 
 <div align="center">
-
-# S Y D N E Y  F I N K
-
-`M E D U S Y D`
-
-**Question everything. Engineer with purpose.**
-
-SYSTEMS ENGINEERING · SOFTWARE DEVELOPMENT · TECHNOLOGY
-
+  <img src="./banner.svg" alt="Sydney Fink — MEDUSYD | Independent Engineering" width="100%">
 </div>
 
 ---
