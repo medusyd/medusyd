@@ -7,7 +7,16 @@
 <img src="./assets/codex/codex-philosophy.svg" alt="Chapter III — Engineering Philosophy" width="100%">
 <img src="./assets/codex/codex-manifesto.svg" alt="Complexity should be justified, not accumulated. Question assumptions before engineering solutions. Understand the system before attempting to change it. Treat security as a foundation, not an afterthought. Automate with intention, not simply because you can. Design for adaptability rather than temporary convenience. Never stop questioning why." width="100%">
 <img src="./assets/codex/codex-laboratory.svg" alt="Chapter IV — The Laboratory" width="100%">
-<img src="./assets/codex/codex-archive.svg" alt="An archive of curiosity — experiments, research, open source." width="100%">
+<a href="./laboratory/kronos.md"><img src="./assets/laboratory/kronos.svg" alt="Kronos" width="100%"></a>
+<a href="./laboratory/lighthouse.md"><img src="./assets/laboratory/lighthouse.svg" alt="Lighthouse" width="100%"></a>
+<a href="./laboratory/global-soldier-metrics.md"><img src="./assets/laboratory/global-soldier-metrics.svg" alt="Global Soldier Metrics" width="100%"></a>
+<a href="./laboratory/termtrack.md"><img src="./assets/laboratory/termtrack.svg" alt="TermTrack" width="100%"></a>
+<a href="./laboratory/bookworm.md"><img src="./assets/laboratory/bookworm.svg" alt="Bookworm" width="100%"></a>
+<a href="./laboratory/medusyd.md"><img src="./assets/laboratory/medusyd.svg" alt="MEDUSYD" width="100%"></a>
+<a href="./laboratory/custom-web-platform.md"><img src="./assets/laboratory/custom-web-platform.svg" alt="Custom Web Platform" width="100%"></a>
+<a href="./laboratory/velora.md"><img src="./assets/laboratory/velora.svg" alt="Velora" width="100%"></a>
+<a href="./laboratory/patient-centered-health-data.md"><img src="./assets/laboratory/patient-centered-health-data.svg" alt="Patient-Centered Health Data" width="100%"></a>
+<a href="./laboratory/applied-information-technology.md"><img src="./assets/laboratory/applied-information-technology.svg" alt="Applied Information Technology" width="100%"></a>
 <img src="./assets/codex/codex-arsenal.svg" alt="Chapter V — Technical Arsenal" width="100%">
 <img src="./assets/codex/codex-arsenal-cards.svg" alt="Technical Arsenal: Languages: Java, JavaScript / TypeScript, SQL, HTML &amp; CSS; Frameworks: React, Spring / Spring Boot, Vue.js / Nuxt (active development); Infrastructure: Microsoft Azure, AWS access administration, Linux / networking, Docker; Data &amp; Integration: Azure SQL / relational databases, RESTful APIs, Database performance analysis, Payment integrations; Security: Application security, Vulnerability remediation, Risk assessment / intrusion detection, Secure coding; Electronics: AC / DC electronics, Hardware diagnostics &amp; repair, Signal-path analysis / schematics, Communications systems; Engineering Tooling: Git / GitHub / GitHub Projects, Command line interface, Pivotal Tracker, AI-assisted workflows; Development Practices: Object-oriented programming, Test-driven development, Pair programming / Agile, Deployment pipelines; Business Technology: Advanced spreadsheets, Digital business applications, Process engineering, Documentation / reporting; Technology Leadership: Engineering management, Product roadmapping, Technology strategy, Risk and resource planning; currently developing a custom Nuxt and Vue.js website." width="100%">
 <img src="./assets/codex/codex-distinctions.svg" alt="Chapter VI — Distinctions" width="100%">
