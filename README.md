@@ -1,26 +1,16 @@
 
 <div align="center">
-  <img src="./banner.svg" alt="Sydney Fink — MEDUSYD | Independent Engineering" width="100%">
-</div>
-
-## <img src="./codex-engineer-panel.svg" alt="Chapter I — The Engineer. I approach engineering as a discipline of understanding, questioning, and deliberately constructing systems that are built to endure. My background spans military electronics, systems engineering, software development, infrastructure, and technical leadership. I am particularly interested in the intersection of technology, human behavior, organizational structure, and systemic resilience." width="100%">
-
-## <img src="./codex-domains.svg" alt="Chapter II — Technical Domains" width="100%">
-
+<img src="./banner.svg" alt="Sydney Fink — MEDUSYD | Independent Engineering" width="100%">
+<img src="./codex-engineer-panel.svg" alt="Chapter I — The Engineer. I approach engineering as a discipline of understanding, questioning, and deliberately constructing systems that are built to endure. My background spans military electronics, systems engineering, software development, infrastructure, and technical leadership. I am particularly interested in the intersection of technology, human behavior, organizational structure, and systemic resilience." width="100%">
+<img src="./codex-domains.svg" alt="Chapter II — Technical Domains" width="100%">
 <img src="./codex-domain-cards.svg" alt="Architecture: systems and integration; Development: software and applications; Infrastructure: reliability and operations; Security: protection and resilience; Automation: process and optimization; Strategy: direction and sustainability." width="100%">
-
-## <img src="./codex-philosophy.svg" alt="Chapter III — Engineering Philosophy" width="100%">
-
+<img src="./codex-philosophy.svg" alt="Chapter III — Engineering Philosophy" width="100%">
 <img src="./codex-manifesto.svg" alt="Complexity should be justified, not accumulated. Question assumptions before engineering solutions. Understand the system before attempting to change it. Treat security as a foundation, not an afterthought. Automate with intention, not simply because you can. Design for adaptability rather than temporary convenience. Never stop questioning why." width="100%">
-
-## <img src="./codex-laboratory.svg" alt="Chapter IV — The Laboratory" width="100%">
-
+<img src="./codex-laboratory.svg" alt="Chapter IV — The Laboratory" width="100%">
 <img src="./codex-archive.svg" alt="An archive of curiosity — experiments, research, open source." width="100%">
-
-*The archive is being assembled.*
-
-## <img src="./codex-arsenal.svg" alt="Chapter V — Technical Arsenal" width="100%">
-
-*The instruments of intentional engineering. Documentation in progress.*
-
+<img src="./codex-arsenal.svg" alt="Chapter V — Technical Arsenal" width="100%">
+<img src="./codex-arsenal-cards.svg" alt="Technical Arsenal: Languages: Java, JavaScript / TypeScript, SQL, HTML &amp; CSS; Frameworks: React, Spring / Spring Boot, Vue.js / Nuxt (active development); Infrastructure: Microsoft Azure, AWS access administration, Linux / networking, Docker; Data &amp; Integration: Azure SQL / relational databases, RESTful APIs, Database performance analysis, Payment integrations; Security: Application security, Vulnerability remediation, Risk assessment / intrusion detection, Secure coding; Electronics: AC / DC electronics, Hardware diagnostics &amp; repair, Signal-path analysis / schematics, Communications systems; Engineering Tooling: Git / GitHub / GitHub Projects, Command line interface, Pivotal Tracker, AI-assisted workflows; Development Practices: Object-oriented programming, Test-driven development, Pair programming / Agile, Deployment pipelines; Business Technology: Advanced spreadsheets, Digital business applications, Process engineering, Documentation / reporting; Technology Leadership: Engineering management, Product roadmapping, Technology strategy, Risk and resource planning; currently developing a custom Nuxt and Vue.js website." width="100%">
+<img src="./codex-distinctions.svg" alt="Chapter VI — Distinctions" width="100%">
+<img src="./codex-distinctions-panel.svg" alt="Army Commendation Medal (2021): NCOIC, Battalion Communications &amp; Electronics Shop. 3,000+ services and repairs on equipment valued at over $2 million. Developed a battalion-level shop SOP and inventory standard.; Army Futures Command Tech Accelerator (2022): Army Software Factory — Software Development. Completed individual and team-based full-stack application projects.; Battalion Soldier of the Month (2021): Recognized in April 2021.; CTEC / CCHS Technical &amp; Business Education (2017): IC3 Digital Literacy; Computer Technology II; Digital Business Applications. Business Communication I &amp; II; Entrepreneurship; Business Law. Entrepreneurship &amp; Management Pathways; Senior Vice President recognition." width="100%">
 <img src="./codex-footer.svg" alt="Built with intention, always evolving. Established 2026 — MEDUSYD." width="100%">
+</div>
