@@ -1,27 +1,16 @@
-# The Laboratory
+<div align="center">
+<img src="../assets/codex/codex-laboratory.svg" alt="The Laboratory" width="100%">
+<a href="../README.md"><img src="../assets/laboratory/study/return-codex.svg" alt="Return to the Codex" width="100%"></a>
+<a href="kronos.md"><img src="../assets/laboratory/kronos.svg" alt="Kronos" width="100%"></a>
+<a href="lighthouse.md"><img src="../assets/laboratory/lighthouse.svg" alt="Lighthouse" width="100%"></a>
+<a href="global-soldier-metrics.md"><img src="../assets/laboratory/global-soldier-metrics.svg" alt="Global Soldier Metrics" width="100%"></a>
+<a href="termtrack.md"><img src="../assets/laboratory/termtrack.svg" alt="TermTrack" width="100%"></a>
+<a href="bookworm.md"><img src="../assets/laboratory/bookworm.svg" alt="Bookworm" width="100%"></a>
+<a href="medusyd.md"><img src="../assets/laboratory/medusyd.svg" alt="MEDUSYD — The Engineer’s Codex" width="100%"></a>
+<a href="custom-web-platform.md"><img src="../assets/laboratory/custom-web-platform.svg" alt="Custom Web Platform" width="100%"></a>
+<a href="velora.md"><img src="../assets/laboratory/velora.svg" alt="Velora" width="100%"></a>
+<a href="patient-centered-health-data.md"><img src="../assets/laboratory/patient-centered-health-data.svg" alt="Patient-Centered Health Data" width="100%"></a>
+<a href="applied-information-technology.md"><img src="../assets/laboratory/applied-information-technology.svg" alt="Applied Information Technology" width="100%"></a>
+<img src="../assets/codex/codex-footer.svg" alt="Built with intention, always evolving." width="100%">
+</div>
 
-An archive of engineering projects, experiments and academic work.
-
-[Return to the Codex](../README.md)
-
-## Professional Engineering
-
-- [Kronos](kronos.md) — Army Software Factory · 2022 · Team project
-- [Lighthouse](lighthouse.md) — Army Software Factory · 2022 · Team project
-- [Global Soldier Metrics](global-soldier-metrics.md) — Army Software Factory · 2022 · Team capstone · Product Manager
-- [TermTrack](termtrack.md) — 2026 · Sole developer · Self-initiated
-
-## Independent Engineering
-
-- [Bookworm](bookworm.md) — Army Software Factory · 2022 · Individual project
-- [MEDUSYD — The Engineer’s Codex](medusyd.md) — 2026 · Active development
-- [Custom Web Platform](custom-web-platform.md) — 2026 · Private collaborative project
-
-## Experimental Development
-
-- [Velora](velora.md) — 2026 · AI-assisted development
-
-## Academic Works
-
-- [Patient-Centered Health Data](patient-centered-health-data.md) — Arizona State University · Collaborative engineering concept
-- [Applied Information Technology](applied-information-technology.md) — Arizona State University · Selected coursework

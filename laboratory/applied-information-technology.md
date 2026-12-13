@@ -1,35 +1,8 @@
-# Applied Information Technology
-
-*Academic Works · Arizona State University · Selected coursework*
-
-[Return to the Laboratory](README.md)
-
-## Objective
-
-Develop foundational skills in information technology and systems design.
-
-## Contributions
-
-Completed coursework involving entity-relationship diagrams, SQL and database management, and network topology.
-
-## Technical disciplines
-
-Relational data modeling, SQL, database management and networking fundamentals.
-
-## Selected areas of study
-| Area | Coursework |
-| --- | --- |
-| Relational databases | Entity-relationship diagrams, relational modeling, SQL and database management |
-| Networking | Network topology and infrastructure fundamentals |
-| Engineering design | Problem identification and collaborative solution conceptualization |
-
-## Scope
-This entry summarizes selected academic exercises rather than a standalone software application or completed degree. Original coursework files are no longer available for inspection.
-
-## Project status
-
-Selected coursework, not a completed degree or standalone software application.
-
-## Source availability
-
-Original academic files unavailable.
+<div align="center">
+<a href="README.md"><img src="../assets/laboratory/study/return-laboratory.svg" alt="Return to the Laboratory" width="100%"></a>
+<a href="../README.md"><img src="../assets/laboratory/study/return-codex.svg" alt="Return to the Codex" width="100%"></a>
+<img src="../assets/laboratory/study/applied-information-technology-panel.svg" alt="Applied Information Technology; Academic Works · Arizona State University · Selected coursework; Objective: Develop foundational skills in information technology and systems design.; Contributions: Completed coursework involving entity-relationship diagrams, SQL and database management, and network topology.; Technical disciplines: Relational data modeling, SQL, database management and networking fundamentals.; Selected areas of study: | Area | Coursework | | --- | --- | | Relational databases | Entity-relationship diagrams, relational modeling, SQL and database management | | Networking | Network topology and infrastructure fundamentals | | Engineering design | Problem identification and collaborative solution conceptualization |; Scope: This entry summarizes selected academic exercises rather than a standalone software application or completed degree. Original coursework files are no longer available for inspection.; Project status: Selected coursework, not a completed degree or standalone software application.; Source availability: Original academic files unavailable." width="100%">
+<a href="README.md"><img src="../assets/laboratory/study/return-laboratory.svg" alt="Return to the Laboratory" width="100%"></a>
+<a href="../README.md"><img src="../assets/laboratory/study/return-codex.svg" alt="Return to the Codex" width="100%"></a>
+<img src="../assets/codex/codex-footer.svg" alt="Built with intention, always evolving." width="100%">
+</div>

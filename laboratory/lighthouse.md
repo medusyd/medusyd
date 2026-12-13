@@ -1,36 +1,8 @@
-# Lighthouse
-
-*Professional Engineering · Army Software Factory · 2022 · Team project*
-
-[Return to the Laboratory](README.md)
-
-## Objective
-
-Reduce barriers to accessing sensitive support services and advocacy resources.
-
-## Contributions
-
-Performed functional and scenario-based testing, evaluated user journeys and interface usability, and provided feedback on accessibility and navigation.
-
-## Technical disciplines
-
-Functional testing, human-centered design, usability evaluation and requirements validation.
-
-## Engineering context
-The project explored a centralized digital pathway to sensitive support services, essential documentation, advocacy resources and peer support communities.
-
-## Individual contributions in detail
-- Exercised functional workflows through realistic user scenarios.
-- Evaluated whether users could locate relevant resources and navigate the interface intuitively, including under emotional distress.
-- Communicated usability and accessibility observations to the development team.
-
-## Design considerations
-Reducing cognitive burden and making support resources discoverable were central considerations. This entry describes historical testing contributions, not a formal accessibility audit or certification.
-
-## Project status
-
-Historical team project; no formal accessibility certification claimed.
-
-## Source availability
-
-Source code unavailable · Military access and distribution limitations.
+<div align="center">
+<a href="README.md"><img src="../assets/laboratory/study/return-laboratory.svg" alt="Return to the Laboratory" width="100%"></a>
+<a href="../README.md"><img src="../assets/laboratory/study/return-codex.svg" alt="Return to the Codex" width="100%"></a>
+<img src="../assets/laboratory/study/lighthouse-panel.svg" alt="Lighthouse; Professional Engineering · Army Software Factory · 2022 · Team project; Objective: Reduce barriers to accessing sensitive support services and advocacy resources.; Contributions: Performed functional and scenario-based testing, evaluated user journeys and interface usability, and provided feedback on accessibility and navigation.; Technical disciplines: Functional testing, human-centered design, usability evaluation and requirements validation.; Engineering context: The project explored a centralized digital pathway to sensitive support services, essential documentation, advocacy resources and peer support communities.; Individual contributions in detail: - Exercised functional workflows through realistic user scenarios. - Evaluated whether users could locate relevant resources and navigate the interface intuitively, including under emotional distress. - Communicated usability and accessibility observations to the development team.; Design considerations: Reducing cognitive burden and making support resources discoverable were central considerations. This entry describes historical testing contributions, not a formal accessibility audit or certification.; Project status: Historical team project; no formal accessibility certification claimed.; Source availability: Source code unavailable · Military access and distribution limitations." width="100%">
+<a href="README.md"><img src="../assets/laboratory/study/return-laboratory.svg" alt="Return to the Laboratory" width="100%"></a>
+<a href="../README.md"><img src="../assets/laboratory/study/return-codex.svg" alt="Return to the Codex" width="100%"></a>
+<img src="../assets/codex/codex-footer.svg" alt="Built with intention, always evolving." width="100%">
+</div>
